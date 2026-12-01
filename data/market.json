@@ -1,7 +1,7 @@
 {
   "rate": {
-    "value": 7.28,
-    "asOf": "2026-11-19",
+    "value": 7.21,
+    "asOf": "2026-11-25",
     "source": "Freddie Mac PMMS 30-year fixed"
   },
   "market": {
@@ -15,5 +15,5 @@
     "throughDate": "2026-10-12",
     "source": "Lawton Board of REALTORS Paragon MLS, Comanche County residential, year to date"
   },
-  "updated": "2026-11-24"
+  "updated": "2026-12-01"
 }
